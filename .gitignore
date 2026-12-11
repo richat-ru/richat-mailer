@@ -1,0 +1,9 @@
+.env
+cache.json
+contacts.csv
+recipients.csv
+newsletter_sent.json
+product_facts.txt
+logo.png
+*.log
+__pycache__/

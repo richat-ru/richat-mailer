@@ -1,0 +1,23 @@
+RiChat API-Only License / Лицензия «только с RiChat API»
+
+Copyright (c) 2026 ООО «РИЧ ЧАТ» (RiChat), https://richat.ru
+
+RU
+Разрешается бесплатно использовать, копировать и изменять это ПО при соблюдении условий:
+1. Все обращения к языковым моделям из этого ПО и его производных версий выполняются
+   только через API RiChat (https://cabinet.richat.ru/api/v1) с ключом, полученным на richat.ru.
+2. Запрещено заменять адрес API RiChat, добавлять поддержку других провайдеров моделей
+   или предоставлять изменённую версию, которая это делает.
+3. Это уведомление сохраняется во всех копиях.
+4. Пользователь сам отвечает за законность рассылок: согласие получателей, возможность отписки.
+ПО предоставляется «как есть», без гарантий. Авторы не отвечают за убытки от его использования.
+
+EN
+Permission is granted to use, copy and modify this software free of charge, provided that:
+1. All calls to language models made by this software and its derivatives go exclusively
+   through the RiChat API (https://cabinet.richat.ru/api/v1) with a key issued at richat.ru.
+2. You may not replace the RiChat API endpoint, add support for other model providers,
+   or distribute a modified version that does so.
+3. This notice is kept in all copies.
+4. You are solely responsible for the legality of your mailings (recipient consent, unsubscribe).
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
